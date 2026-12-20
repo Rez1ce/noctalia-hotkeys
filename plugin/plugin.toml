@@ -1,0 +1,24 @@
+id = "local/hotkeys"
+name = "Избранные хоткеи"
+version = "1.0.0"
+plugin_api = 52
+author = "local"
+license = "MIT"
+icon = "keyboard"
+description = "Закреплённая шпаргалка Blender и системы. Колесо на значке переключает набор."
+dependencies = ["python3", "umbriel", "blender", "bwrap"]
+
+[[widget]]
+id = "button"
+entry = "widget.luau"
+
+[[layer]]
+id = "sheet"
+entry = "sheet.luau"
+layer = "overlay"
+output = "focused"
+anchors = ["bottom", "right"]
+margins = { bottom = 44, right = 12 }
+exclusive_zone = -1
+keyboard = "none"
+visible = false
